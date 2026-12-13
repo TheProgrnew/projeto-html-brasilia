@@ -1,0 +1,15 @@
+# Arquivos temporarios
+*.tmp
+*.log
+*.bak
+
+# Arquivos do sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Configuracoes locais do VS Code
+.vscode/
+
+# Arquivos com variaveis de ambiente
+.env
